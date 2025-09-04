@@ -1,0 +1,12 @@
+// 1. Abstracts
+@use "./styles/abstracts/functions" as *;
+@use "./styles/abstracts/variables" as *;
+@use "./styles/abstracts/mixins" as *;
+
+// 2. Base
+@use "./styles/base/reset" as *;
+@use "./styles/base/base" as *;
+@use "./styles/base/typography" as *;
+
+// 3. Layout/Partials
+@use "./styles/partials/layout" as *;
